@@ -1,14 +1,19 @@
 package com.nicodev.gitcv.application.port.in;
 
+import java.util.List;
+
+import com.nicodev.gitcv.application.command.CreateProjectCommand;
+import com.nicodev.gitcv.domain.model.Project;
+
 public interface ProjectUseCase {
 
-  void addProject();
+  void addProject(CreateProjectCommand command);
 
-  void updateProject();
+  void updateProject(Project project);
 
-  void removeProject();
+  void removeProject(String projectId);
 
-  void obtainProject();
+  Project obtainProject();
 
-  void obtainProjects();
+  List<Project> obtainProjects();
 }
