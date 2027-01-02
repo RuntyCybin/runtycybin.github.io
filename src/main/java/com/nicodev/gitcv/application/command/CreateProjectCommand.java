@@ -1,11 +1,10 @@
 package com.nicodev.gitcv.application.command;
 
-public class CreateProjectCommand {
-  private final String name;
-  private final String description;
-  private final String repositoryUrl;
-  private final String demoUrl;
-
+public record CreateProjectCommand(
+    String name,
+    String description,
+    String repositoryUrl,
+    String demoUrl) {
   public CreateProjectCommand(String name, String description, String repositoryUrl, String demoUrl) {
     this.name = name;
     this.description = description;
