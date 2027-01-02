@@ -5,7 +5,10 @@ public record CreateProjectCommand(
     String description,
     String repositoryUrl,
     String demoUrl) {
-  public CreateProjectCommand(String name, String description, String repositoryUrl, String demoUrl) {
+  public CreateProjectCommand(String name,
+      String description,
+      String repositoryUrl,
+      String demoUrl) {
     this.name = name;
     this.description = description;
     this.repositoryUrl = repositoryUrl;
